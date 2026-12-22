@@ -1,0 +1,44 @@
+{
+ "0x0005DF": {
+  "use": "two",
+  "two": [
+   "When EN is 15+ and Will 120+, reduces damage from all",
+   "attacks (except barrier-piercing weapons) by 1500."
+  ]
+ },
+ "0x0006AF": {
+  "use": "two",
+  "two": [
+   "When EN is 5+ and Will 120+, nullifies up to 800",
+   "damage from attacks (except barrier-piercing weapons)."
+  ]
+ },
+ "0x00078B": {
+  "use": "two",
+  "two": [
+   "When EN is 15+ and Will 120+, nullifies up to 1800",
+   "damage from attacks (except barrier-piercing weapons)."
+  ]
+ },
+ "0x000914": {
+  "use": "two",
+  "two": [
+   "When EN is 5+ and Will 120+, reduces damage from all",
+   "attacks (except barrier-piercing weapons) by 1500."
+  ]
+ },
+ "0x000B47": {
+  "use": "two",
+  "two": [
+   "When EN is 5+ and Will 110+, nullifies damage up to",
+   "Telekinesis Lv x200 (except barrier-piercing weapons)."
+  ]
+ },
+ "0x000C6D": {
+  "use": "two",
+  "two": [
+   "When EN is 5+ and Will 110+, nullifies damage up to",
+   "Telekinesis Lv x250 (except barrier-piercing weapons)."
+  ]
+ }
+}
